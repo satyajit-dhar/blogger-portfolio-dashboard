@@ -1,0 +1,408 @@
+{
+  "v": 2,
+  "hero": {
+    "eyebrow": "Hello, I am",
+    "name": "Your Name",
+    "role": "Your Job Title",
+    "intro": "One or two sentences about what you do and who you help.",
+    "button1": "View My Work",
+    "button2": "Contact Me",
+    "photo": null
+  },
+  "services": {
+    "eyebrow": "What I Work On",
+    "title": "Marketing, websites and online stores",
+    "items": [
+      {
+        "icon": "search",
+        "title": "Google Ads",
+        "text": "Search and Shopping campaigns that reach people already looking to buy."
+      },
+      {
+        "icon": "social",
+        "title": "Meta Ads",
+        "text": "Facebook and Instagram campaigns built around clear audiences, offers and creative tests."
+      },
+      {
+        "icon": "chart",
+        "title": "Tracking and Analytics",
+        "text": "GA4 and Google Tag Manager setup, so decisions rest on reliable data."
+      },
+      {
+        "icon": "pin",
+        "title": "SEO",
+        "text": "On-page and local SEO that helps businesses get found in search."
+      },
+      {
+        "icon": "globe",
+        "title": "Website Development",
+        "text": "WordPress websites and WooCommerce stores that are clear, mobile-friendly and easy to use."
+      },
+      {
+        "icon": "cart",
+        "title": "Online Store Management",
+        "text": "Products, orders, shipping, returns and store policies, handled day to day."
+      }
+    ]
+  },
+  "strip": {
+    "items": [
+      {
+        "demo": "d1",
+        "note": "Demo dashboard",
+        "image": null
+      },
+      {
+        "demo": "d2",
+        "note": "Demo campaign report",
+        "image": null
+      },
+      {
+        "demo": "d3",
+        "note": "Demo audience chart",
+        "image": null
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About Me",
+    "title": "A short line about you",
+    "text": "A short paragraph about your background and the work you enjoy.",
+    "button": "See My Experience",
+    "facts": [
+      {
+        "count": "manual",
+        "number": "1",
+        "title": "Sample fact",
+        "text": "A number that says something about you."
+      },
+      {
+        "count": "manual",
+        "number": "2",
+        "title": "Sample fact",
+        "text": "A number that says something about you."
+      },
+      {
+        "count": "manual",
+        "number": "3",
+        "title": "Sample fact",
+        "text": "A number that says something about you."
+      },
+      {
+        "count": "manual",
+        "number": "4",
+        "title": "Sample fact",
+        "text": "A number that says something about you."
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Where I have worked",
+    "items": [
+      {
+        "role": "Job title",
+        "org": "Company, City",
+        "start": "Jan 2025",
+        "end": "",
+        "current": true,
+        "text": "What you do in this job."
+      },
+      {
+        "role": "Earlier job title",
+        "org": "Another company, City",
+        "start": "Jan 2023",
+        "end": "Dec 2024",
+        "current": false,
+        "text": "What you did in this job."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How I Work",
+    "title": "Three steps behind every campaign",
+    "items": [
+      {
+        "title": "Understand the Business",
+        "text": "Learn the product, customers, margins and goals before spending."
+      },
+      {
+        "title": "Track and Test",
+        "text": "Confirm conversions are tracked, then test audiences, offers and creative."
+      },
+      {
+        "title": "Review and Improve",
+        "text": "Report what worked, stop what did not and back the winners."
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "My Work",
+    "title": "Projects and case studies",
+    "items": [
+      {
+        "kind": "demo",
+        "art": "line",
+        "tag": "",
+        "title": "Case study title goes here",
+        "text": "Sample layout for a Google Ads case study. Real results will replace this text.",
+        "image": null,
+        "platform": "",
+        "dates": "",
+        "client": "",
+        "problem": "",
+        "did": "",
+        "results": [],
+        "lessons": "",
+        "cat": "marketing",
+        "role": "",
+        "tools": "",
+        "credits": "",
+        "link": "",
+        "before": null,
+        "after": null,
+        "show": true
+      },
+      {
+        "kind": "demo",
+        "art": "bars",
+        "tag": "",
+        "title": "Case study title goes here",
+        "text": "Sample layout for a Meta Ads case study. Real results will replace this text.",
+        "image": null,
+        "platform": "",
+        "dates": "",
+        "client": "",
+        "problem": "",
+        "did": "",
+        "results": [],
+        "lessons": "",
+        "cat": "marketing",
+        "role": "",
+        "tools": "",
+        "credits": "",
+        "link": "",
+        "before": null,
+        "after": null,
+        "show": true
+      }
+    ]
+  },
+  "certs": {
+    "eyebrow": "Certifications",
+    "title": "Trained on the platforms I use",
+    "items": [
+      {
+        "name": "Sample certificate",
+        "issuer": "Issuer",
+        "year": "2026",
+        "expires": "",
+        "never": true,
+        "link": ""
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk",
+    "text": "Say how people can reach you.",
+    "button": "Email Me",
+    "email": "you@example.com",
+    "phone": "",
+    "showPhone": false,
+    "linkedin": "",
+    "ask": true
+  },
+  "svc": {
+    "eyebrow": "How I Can Help",
+    "title": "What do you need?",
+    "items": [
+      {
+        "id": "grow",
+        "icon": "chart",
+        "word": "Grow",
+        "title": "Digital Marketing",
+        "short": "Google Ads, Meta Ads, SEO and tracking, so you know what brings customers.",
+        "headline": "Digital marketing you can measure",
+        "intro": "I plan and run Google and Meta campaigns, and set up tracking first, so you can see which spending brings orders or leads.",
+        "points": [
+          {
+            "label": "Google Ads",
+            "text": "Search and Shopping campaigns for people already looking to buy."
+          },
+          {
+            "label": "Meta Ads",
+            "text": "Facebook and Instagram campaigns with clear audiences, offers and creative tests."
+          },
+          {
+            "label": "Tracking",
+            "text": "GA4 and Google Tag Manager, checked before money is spent."
+          },
+          {
+            "label": "SEO",
+            "text": "On-page and local SEO, and clean product data for Google."
+          }
+        ],
+        "tools": "Google Ads, Meta Ads, GA4, Google Tag Manager, Google Merchant Center",
+        "steps": [
+          {
+            "label": "Understand the business",
+            "text": "Learn the product, customers, margins and goals before spending."
+          },
+          {
+            "label": "Track and test",
+            "text": "Confirm tracking works, then test audiences, offers and creative."
+          },
+          {
+            "label": "Review and improve",
+            "text": "Report what worked, stop what did not and back the winners."
+          }
+        ]
+      },
+      {
+        "id": "build",
+        "icon": "globe",
+        "word": "Build",
+        "title": "Websites and Online Stores",
+        "short": "WordPress websites and WooCommerce stores that work well on every device.",
+        "headline": "Websites and online stores that are easy to use",
+        "intro": "I build business websites and online stores, from layout and products to payment, delivery and tracking.",
+        "points": [
+          {
+            "label": "Business websites",
+            "text": "Clear pages that explain what you do and how to contact you."
+          },
+          {
+            "label": "Online stores",
+            "text": "Products, categories, cart and checkout on WooCommerce."
+          },
+          {
+            "label": "Payment and delivery",
+            "text": "Payment gateway, courier and shipping charge setup."
+          },
+          {
+            "label": "Speed and search",
+            "text": "Light pages, SEO basics and analytics from day one."
+          }
+        ],
+        "tools": "WordPress, WooCommerce, Kadence, Razorpay, Shiprocket, Blogger, AI tools",
+        "steps": [
+          {
+            "label": "Plan",
+            "text": "Agree the pages, products and goals before any design work."
+          },
+          {
+            "label": "Build and check",
+            "text": "Build it, then check it on phone, tablet and computer."
+          },
+          {
+            "label": "Hand over",
+            "text": "Show you how to use it, and fix what comes up after launch."
+          }
+        ]
+      },
+      {
+        "id": "run",
+        "icon": "cart",
+        "word": "Run",
+        "title": "Online Store Management",
+        "short": "Orders, shipping, customer support and products, handled day to day.",
+        "headline": "Daily management for your online store",
+        "intro": "I look after the daily work of an online store, so orders move on time and products stay correct.",
+        "points": [
+          {
+            "label": "Orders",
+            "text": "Checking, processing and updating online orders."
+          },
+          {
+            "label": "Shipping",
+            "text": "Booking couriers and following deliveries."
+          },
+          {
+            "label": "Customer support",
+            "text": "Helping customers with questions, returns and refunds."
+          },
+          {
+            "label": "Products and stock",
+            "text": "Prices, stock, new products and offers kept up to date."
+          }
+        ],
+        "tools": "WooCommerce, WordPress, Shiprocket, Razorpay",
+        "steps": [
+          {
+            "label": "Learn your store",
+            "text": "Understand your products, couriers, policies and customers."
+          },
+          {
+            "label": "Run it daily",
+            "text": "Handle orders, messages and product updates on time."
+          },
+          {
+            "label": "Report",
+            "text": "Share what happened, what needs attention and what to improve."
+          }
+        ]
+      }
+    ]
+  },
+  "hire": {
+    "show": true,
+    "title": "Hire Me",
+    "headline": "Your services and prices",
+    "intro": "Say who you help and how pricing works.",
+    "whatsapp": "",
+    "points": [
+      {
+        "label": "Sample point",
+        "text": "A reason to hire you."
+      }
+    ],
+    "offer": "",
+    "webText": "Who this package is for.",
+    "storeText": "Who this package is for.",
+    "monthlyText": "How monthly work is paid for.",
+    "plans": [
+      {
+        "group": "web",
+        "name": "Sample package",
+        "price": "1,000",
+        "unit": "one-time",
+        "time": "",
+        "badge": "",
+        "text": "First thing included\nSecond thing included"
+      },
+      {
+        "group": "store",
+        "name": "Sample package",
+        "price": "1,000",
+        "unit": "one-time",
+        "time": "",
+        "badge": "",
+        "text": "First thing included\nSecond thing included"
+      },
+      {
+        "group": "monthly",
+        "name": "Sample package",
+        "price": "1,000",
+        "unit": "a month",
+        "time": "",
+        "badge": "",
+        "text": "First thing included\nSecond thing included"
+      }
+    ],
+    "addons": [
+      {
+        "label": "Sample extra",
+        "text": "Price"
+      }
+    ],
+    "costs": "Say what is not included in your prices.",
+    "faq": [
+      {
+        "label": "Sample question?",
+        "text": "Your answer."
+      }
+    ],
+    "gst": ""
+  }
+}
