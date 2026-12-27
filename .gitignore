@@ -1,0 +1,4 @@
+config.json
+dist/
+backup/
+__pycache__/
